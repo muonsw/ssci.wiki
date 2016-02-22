@@ -1,5 +1,11 @@
 ## Forecasting functions
 
+[Exponential Smoothing](https://github.com/muonsw/ssci/wiki/Forecasting#exponential-smoothing)
+
+[Holt Smoothing](https://github.com/muonsw/ssci/wiki/Forecasting#holt-smoothing)
+
+[Holt Winters Smoothing](https://github.com/muonsw/ssci/wiki/Forecasting#holt-winters-smoothing)
+
 ### Exponential smoothing
 `ssci.fore.expon()`
 
