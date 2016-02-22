@@ -1,7 +1,3 @@
-# ssci
-
-JavaScript smoothing, seasonal and regression functions
-
 ## Forecasting functions
 
 ### Exponential smoothing
