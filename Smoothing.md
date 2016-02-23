@@ -1,7 +1,9 @@
-# Kernel Smoothing
+## Smoothing Functions
 
-# Quadratic Smoothing
+### Kernel Smoothing
 
-# Filter Smoothing
+### Quadratic Smoothing
 
-# Exponentially weighted moving average
+### Filter Smoothing
+
+### Exponentially weighted moving average
