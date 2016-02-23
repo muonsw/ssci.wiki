@@ -1,7 +1,14 @@
-# Polynomial least squares regression
+## Regression Functions
 
-# Polynomial least squares regression using Big objects
+* [Polynomial](https://github.com/muonsw/ssci/wiki/Regression#polynomial_least_squares_regression)
+* [Polynomial Big](https://github.com/muonsw/ssci/wiki/Regression#polynomial_least_squares_regression_using_big_objects)
+* [Determinant](https://github.com/muonsw/ssci/wiki/Regression#determinant)
+* [Determinant Big](https://github.com/muonsw/ssci/wiki/Regression#determinant_using_big_objects)
 
-# Determinant
+### Polynomial least squares regression
 
-# Determinant using Big Objects
+### Polynomial least squares regression using Big objects
+
+### Determinant
+
+### Determinant using Big objects
